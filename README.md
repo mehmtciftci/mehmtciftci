@@ -1,8 +1,6 @@
-# Mehmet Sait Çiftçi
-
-**Open-source contributor · Android applications · AI & model training**
-
-Istanbul, Türkiye · Open to remote opportunities
+<div align="center">
+  <img src="./assets/profile-header.svg" alt="Mehmet Sait Çiftçi — open source, Android, AI and model training" width="100%" />
+</div>
 
 ## About me
 

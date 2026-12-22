@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="Mehmet Sait Çiftçi — open source, Android, AI and model training" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header.svg" />
+    <img src="./assets/profile-header.svg" alt="Mehmet Sait Çiftçi — open source, Android, AI and model training" width="100%" />
+  </picture>
 </div>
 
 ## About me

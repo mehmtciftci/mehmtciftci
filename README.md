@@ -1,10 +1,8 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header.svg" />
-    <img src="./assets/profile-header.svg" alt="Mehmet Sait Çiftçi — open source, Android, AI and model training" width="100%" />
-  </picture>
-</div>
+# Mehmet Sait Çiftçi
+
+**Open-source contributor · Android applications · AI & model training**
+
+Istanbul, Türkiye · Open to remote opportunities
 
 ## About me
 

@@ -1,12 +1,17 @@
 # Mehmet Sait Çiftçi
 
-**Open-source contributor · Android applications · AI & model training**
+**AI-Assisted Coding student · Open-source contributor · Android & AI**
 
 Istanbul, Türkiye · Open to remote opportunities
 
 ## About me
 
 I am an open-source contributor interested in artificial intelligence, model training, Android app development, and emerging technologies. I enjoy researching new technologies, experimenting with machine learning models, and turning ideas into useful Android applications. I maintain RingForOne and contribute bug fixes, testing improvements, and documentation to open-source projects. I am open to remote full-time, part-time, and contract opportunities.
+
+## Education
+
+**Anadolu University, Faculty of Open Education**  
+Associate degree program in [AI-Assisted Coding](https://www.anadolu.edu.tr/en/open-education/programs/programs-in-turkey/associate-degree-programs-in-the-faculty-of-open-education/ai-assisted-coding) · Currently studying
 
 ## Featured project
 
@@ -30,6 +35,7 @@ I am an open-source contributor interested in artificial intelligence, model tra
 | Area | Focus |
 | :--- | :--- |
 | 🧠 Artificial intelligence | Model training and machine learning experiments |
+| Python | Learning and experimenting with Python |
 | 📱 Android applications | Useful, accessible mobile experiences |
 | 🔬 Technology research | Exploring emerging tools and practical projects |
 | 🛠️ Open source | Bug fixes, software tests, and documentation |
